@@ -117,7 +117,7 @@ app.layout = html.Div(style={"backgroundColor": COLOR_BG, "color": "#e6edf3",
 
         # ---------- FILA 1: dos graficas con un controlador comun ----------
         html.Div(style=CARD, children=[
-            html.H3("1-2. Distribucion por categoria sociodemografica"),
+            html.H3("1. Distribucion por categoria sociodemografica"),
             html.Label("Controlador 1 — Variable categorica:"),
             dcc.Dropdown(
                 id="dd-categoria",
@@ -134,7 +134,7 @@ app.layout = html.Div(style={"backgroundColor": COLOR_BG, "color": "#e6edf3",
 
         # ---------- FILA 2: histograma con slider ----------
         html.Div(style=CARD, children=[
-            html.H3("3. Distribucion de una variable numerica por ingreso"),
+            html.H3("2. Distribucion de una variable numerica por ingreso"),
             html.Label("Controlador 2 — Variable numerica:"),
             dcc.RadioItems(
                 id="rb-numerica",
@@ -151,13 +151,13 @@ app.layout = html.Div(style={"backgroundColor": COLOR_BG, "color": "#e6edf3",
 
         # ---------- FILA 3: correlacion ----------
         html.Div(style=CARD, children=[
-            html.H3("4. Mapa de calor de correlacion"),
+            html.H3("3. Mapa de calor de correlacion"),
             dcc.Graph(id="g-corr"),
         ]),
 
         # ---------- FILA 4: control de prediccion (regresion) ----------
         html.Div(style=CARD, children=[
-            html.H3("5. Predictor de horas de trabajo por semana"),
+            html.H3("4. Predictor de horas de trabajo por semana"),
             html.P("Modelo: Random Forest Regressor (mejor R² del notebook). "
                    "Ingrese una instancia para predecir las horas semanales."),
             html.Div(style={"display": "flex", "gap": "24px",
@@ -181,7 +181,7 @@ app.layout = html.Div(style={"backgroundColor": COLOR_BG, "color": "#e6edf3",
 
         # ---------- FILA 5: mapa interactivo ----------
         html.Div(style=CARD, children=[
-            html.H3("6. Mapa interactivo — Panama a nivel de distritos"),
+            html.H3("5. Mapa interactivo — Panama a nivel de distritos"),
             html.Label("Variable sociodemografica:"),
             dcc.Dropdown(
                 id="dd-mapa",
