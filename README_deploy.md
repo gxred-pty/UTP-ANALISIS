@@ -68,6 +68,4 @@ los datos **reales a nivel de distrito**:
 1. `Procfile` y `runtime.txt` ya están incluidos.
 2. `heroku create` → `git push heroku main`.
 
-## 4. Entregar el código fuente
-Comprimir la carpeta `dashboard/` completa (con `data/`) e incluirla en el ZIP final.
-Colocar la URL pública del dashboard en el informe (Sección de Resultados).
+
